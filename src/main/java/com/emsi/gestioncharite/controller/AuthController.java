@@ -10,4 +10,8 @@ public class AuthController {
     public String login() {
         return "login";
     }
+    @GetMapping("/register")
+    public String showRegisterPage() {
+        return "register";
+    }
 }
